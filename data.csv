@@ -1,0 +1,9 @@
+customer_id,product,amount,date
+1,Laptop,50000,2024-01-01
+2,Phone,20000,2024-01-02
+1,Mouse,1000,2024-01-03
+3,Keyboard,2000,2024-01-04
+2,Monitor,15000,2024-01-05
+3,Laptop,52000,2024-01-06
+1,Keyboard,1800,2024-01-07
+2,Mouse,1200,2024-01-08
